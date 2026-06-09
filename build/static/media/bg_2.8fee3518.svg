@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="785.48" height="760.924" viewBox="0 0 785.48 760.924">
+  <defs>
+    <linearGradient id="linear-gradient" x1="1" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0bd8bc"/>
+      <stop offset="0" stop-color="#0cd7bc"/>
+      <stop offset="1" stop-color="#713cf7"/>
+    </linearGradient>
+    <filter id="Path_383" x="0" y="45" width="785.48" height="715.924" filterUnits="userSpaceOnUse">
+      <feOffset dy="20" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="35" result="blur"/>
+      <feFlood flood-color="#22b5c9" flood-opacity="0.4"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient-2" x1="0" y1="1" x2="1" y2="0" xlink:href="#linear-gradient"/>
+    <filter id="Path_384" x="263.257" y="0" width="384.023" height="325.096" filterUnits="userSpaceOnUse">
+      <feOffset dy="20" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="35" result="blur-2"/>
+      <feFlood flood-color="#22b5c9" flood-opacity="0.4"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_180" data-name="Group 180" transform="translate(-173 -1181)">
+    <line id="Line_36" data-name="Line 36" x2="24.609" y2="24.848" transform="translate(278 1357.027)" fill="none" stroke="#526ce5" stroke-linecap="round" stroke-width="4"/>
+    <line id="Line_37" data-name="Line 37" x2="47.292" y2="47.292" transform="translate(701.024 1242.109)" fill="none" stroke="#339ad3" stroke-linecap="round" stroke-width="4"/>
+    <line id="Line_38" data-name="Line 38" x2="29.257" y2="28.516" transform="translate(358.282 1757.859)" fill="none" stroke="#4481dd" stroke-linecap="round" stroke-width="4"/>
+    <line id="Line_39" data-name="Line 39" x2="31.722" y2="31.722" transform="translate(741.498 1764.169)" fill="none" stroke="#349ad3" stroke-linecap="round" stroke-width="4"/>
+    <g id="Group_74" data-name="Group 74" opacity="0.8">
+      <g transform="matrix(1, 0, 0, 1, 173, 1181)" filter="url(#Path_383)">
+        <path id="Path_383-2" data-name="Path 383" d="M-8189.832-3382.212c-96.1-10.921-112.475-19.658-210.764-70.982s-154.014-32.519-187.834,0-95,81.9-44.768,236.971,195.475,336.346,422.613,172.541S-8093.736-3371.292-8189.832-3382.212Z" transform="translate(8757.25 3615.02)" opacity="0.8" fill="url(#linear-gradient)"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, 173, 1181)" filter="url(#Path_384)">
+        <path id="Path_384-2" data-name="Path 384" d="M34.188,91.707c29.061,2.485,34.013,4.472,63.734,16.148s46.574,7.4,56.8,0,28.729-18.632,13.537-53.91-59.11-76.518-127.8-39.253S5.13,89.223,34.188,91.707Z" transform="translate(368.26 85)" opacity="0.8" fill="url(#linear-gradient-2)"/>
+      </g>
+    </g>
+  </g>
+</svg>

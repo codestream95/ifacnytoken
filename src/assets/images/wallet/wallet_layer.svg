@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="869.193" viewBox="0 0 1920 869.193">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.986" y1="3.107" x2="0.161" y2="-0.47" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-opacity="0"/>
+      <stop offset="0.19" stop-color="#000204" stop-opacity="0.031"/>
+      <stop offset="0.36" stop-color="#00060f" stop-opacity="0.11"/>
+      <stop offset="0.53" stop-color="#000f21" stop-opacity="0.251"/>
+      <stop offset="0.69" stop-color="#001a3b" stop-opacity="0.439"/>
+      <stop offset="0.84" stop-color="#00295c" stop-opacity="0.69"/>
+      <stop offset="0.99" stop-color="#003b84" stop-opacity="0.988"/>
+      <stop offset="1" stop-color="#003c86"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.72" y1="1.332" x2="0.28" y2="-0.295" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-opacity="0"/>
+      <stop offset="0.02" stop-color="#000205" stop-opacity="0.039"/>
+      <stop offset="0.16" stop-color="#00142d" stop-opacity="0.329"/>
+      <stop offset="0.32" stop-color="#00224d" stop-opacity="0.569"/>
+      <stop offset="0.47" stop-color="#002e66" stop-opacity="0.761"/>
+      <stop offset="0.63" stop-color="#003678" stop-opacity="0.902"/>
+      <stop offset="0.8" stop-color="#003a83" stop-opacity="0.969"/>
+      <stop offset="1" stop-color="#003c86"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="0.887" y1="2.844" x2="0.224" y2="-0.314" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Layer_2" data-name="Layer 2" transform="translate(0)" opacity="0.56" style="mix-blend-mode: exclusion;isolation: isolate">
+    <g id="OBJECTS" transform="translate(0)">
+      <path id="Path_290" data-name="Path 290" d="M.61,777.2V8.466C106.829-6.733,216.768-.906,321.934,21.453c177.2,37.735,342.245,120.049,494.2,218.685,211.56,137.319,407.183,310.337,648.931,382.612,118.224,35.664,244.24,45.633,357.233,95.337a415.816,415.816,0,0,1,96.25,59.112Z" transform="translate(1.452 91.993)" fill="url(#linear-gradient)"/>
+      <path id="Path_291" data-name="Path 291" d="M1.488,38.208a1013.213,1013.213,0,0,1,165.3-27.66,774,774,0,0,1,187.48,5.371,945.852,945.852,0,0,1,185.83,49.634A1590.091,1590.091,0,0,1,723.641,147.2a1500.3,1500.3,0,0,1,327.4,234.13c100.743,94.6,205.733,184.145,312.934,271.374a674.718,674.718,0,0,0,85.684,57.532c28.714,16.849,57.638,33.8,87.018,49.459,59.919,31.873,125.209,51.811,189.761,71.889q24.115,7.477,48.16,15.164c2.668.842,1.545,5.09-1.158,4.212-63.886-20.535-128.614-38.612-190.674-64.482a686.2,686.2,0,0,1-84.385-43.456c-28.5-16.779-57.6-32.469-85.509-50.266-57.111-36.4-108.009-82.806-159.749-126.367s-104.428-88.106-154.484-134.441-98.6-92.6-151.992-134.721A1497.359,1497.359,0,0,0,778.471,182.442c-58.937-34.54-120.33-63.184-183.057-90.212a1061.486,1061.486,0,0,0-185.619-61.5,764.97,764.97,0,0,0-194.711-19.1,1050.308,1050.308,0,0,0-174.492,21.8c-12.707,2.633-25.379,5.546-37.91,8.846a2.211,2.211,0,0,1-1.193-4.247Z" transform="translate(-0.022 -7.216)" fill="url(#linear-gradient-2)"/>
+      <path id="Path_292" data-name="Path 292" d="M.61,619.72V133.557A447.3,447.3,0,0,1,121.326,49.7C236.6-4.85,370.831-11.449,495.583,15.123S736.559,99.614,843.55,169.045C992.487,265.751,1130.3,387.555,1300.4,438.523c83.262,24.922,172,32.013,251.541,66.94,52.723,23.2,102.217,64.061,127.666,114.257Z" transform="translate(1.452 249.473)" fill="url(#linear-gradient-3)"/>
+    </g>
+  </g>
+</svg>

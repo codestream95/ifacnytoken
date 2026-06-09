@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="790" height="790" viewBox="0 0 790 790">
+  <defs>
+    <linearGradient id="linear-gradient" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0bd8bc"/>
+      <stop offset="0" stop-color="#0cd7bc"/>
+      <stop offset="1" stop-color="#713cf7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="Oval" x="0" y="0" width="790" height="790" filterUnits="userSpaceOnUse">
+      <feOffset dy="20" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="35" result="blur"/>
+      <feFlood flood-color="#22b5c9" flood-opacity="0.4"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_179" data-name="Group 179" transform="translate(-929 -184)">
+    <line id="Line_17" data-name="Line 17" x1="52.178" y2="52.178" transform="translate(1172.458 196.313)" fill="none" stroke="#61caff" stroke-linecap="round" stroke-width="4"/>
+    <line id="Line_32" data-name="Line 32" x1="52.178" y2="52.178" transform="translate(1614 262.822)" fill="none" stroke="#61caff" stroke-linecap="round" stroke-width="4"/>
+    <line id="Line_15" data-name="Line 15" x1="32.28" y2="31.462" transform="translate(1358.53 872.538)" fill="none" stroke="#f1194a" stroke-linecap="round" stroke-width="4"/>
+    <line id="Line_16" data-name="Line 16" x1="35" y2="35" transform="translate(1024 739.311)" fill="none" stroke="#02e7b7" stroke-linecap="round" stroke-width="4"/>
+    <g transform="matrix(1, 0, 0, 1, 929, 184)" filter="url(#Oval)">
+      <circle id="Oval-2" data-name="Oval" cx="290" cy="290" r="290" transform="translate(105 85)" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+</svg>

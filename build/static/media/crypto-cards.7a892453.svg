@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="647.07" height="403.074" viewBox="0 0 647.07 403.074">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.728" y1="-0.105" x2="0.849" y2="1.212" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#00b1ff"/>
+      <stop offset="0" stop-color="#0cd7bc"/>
+      <stop offset="1" stop-color="#713cf7"/>
+    </linearGradient>
+    <filter id="Rectangle_266" x="178.684" y="102.436" width="468.386" height="300.639" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feFlood flood-color="#22b5c9" flood-opacity="0.149"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient-2" y1="1" x2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0bd8bc"/>
+      <stop offset="0" stop-color="#0cd7bc"/>
+      <stop offset="1" stop-color="#713cf7"/>
+    </linearGradient>
+    <filter id="Rectangle_265" x="144.917" y="80.65" width="468.386" height="300.639" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="10" result="blur-2"/>
+      <feFlood flood-color="#22b5c9" flood-opacity="0.4"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient-3" y1="1" x2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0bd8bc"/>
+      <stop offset="0" stop-color="#ff5e52"/>
+      <stop offset="1" stop-color="#ff8732"/>
+    </linearGradient>
+    <filter id="Rectangle_264" x="110.5" y="58.5" width="469" height="301" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="10" result="blur-3"/>
+      <feFlood flood-color="#22b5c9" flood-opacity="0.149"/>
+      <feComposite operator="in" in2="blur-3"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient-4" y1="0.021" x2="0.981" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#480cbc"/>
+      <stop offset="1" stop-color="#db242a"/>
+    </linearGradient>
+    <filter id="Rectangle_263" x="0" y="0" width="467" height="300" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="10" result="blur-4"/>
+      <feFlood flood-color="#59168c" flood-opacity="0.149"/>
+      <feComposite operator="in" in2="blur-4"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_635" data-name="Group 635" transform="translate(-330 -767)">
+    <g id="Group_620" data-name="Group 620" transform="translate(539.184 889.936)">
+      <g transform="matrix(1, 0, 0, 1, -209.18, -122.94)" filter="url(#Rectangle_266)">
+        <rect id="Rectangle_266-2" data-name="Rectangle 266" width="407.386" height="239.639" rx="20" transform="translate(209.18 122.94)" stroke="rgba(255,255,255,0.5)" stroke-width="1" fill="url(#linear-gradient)"/>
+      </g>
+      <g id="Group_619" data-name="Group 619" transform="translate(322.69 178.095)">
+        <circle id="Ellipse_47" data-name="Ellipse 47" cx="19.607" cy="19.607" r="19.607" transform="translate(0)" fill="#eb001b" stroke="#fff" stroke-width="1"/>
+        <circle id="Ellipse_48" data-name="Ellipse 48" cx="19.607" cy="19.607" r="19.607" transform="translate(25.053)" fill="#f79e1b" stroke="#fff" stroke-width="1"/>
+      </g>
+      <g id="Group_626" data-name="Group 626" transform="translate(154.757 69.168) rotate(1)" opacity="0.5">
+        <path id="Path_328" data-name="Path 328" d="M49.141,98.283A49.142,49.142,0,1,0,0,49.142,49.142,49.142,0,0,0,49.141,98.283" transform="translate(0 0)" fill="none" stroke="#fff" stroke-width="4"/>
+        <path id="Path_329" data-name="Path 329" d="M0,15.39,43.937.158a2.867,2.867,0,0,1,3.807,2.709V14.116L3.807,29.347A2.867,2.867,0,0,1,0,26.639Z" transform="translate(25.222 12.173)" fill="#02eab8"/>
+        <path id="Path_330" data-name="Path 330" d="M0,4.385,12.254.157a2.873,2.873,0,0,1,3.811,2.717v10.88L3.829,18.049A2.873,2.873,0,0,1,0,15.337Z" transform="translate(44.956 37.453)" fill="#f5194a"/>
+        <path id="Path_331" data-name="Path 331" d="M.078,3.772,10.543.157a2.862,2.862,0,0,1,3.8,2.706v38.7L1.809,36.609A2.861,2.861,0,0,1,0,33.945Z" transform="translate(25.226 45.034)" fill="#fff"/>
+      </g>
+      <g id="Group_634" data-name="Group 634" transform="translate(22.33 22.33)" opacity="0.6">
+        <g id="Rectangle_267" data-name="Rectangle 267" transform="translate(0.486 -0.266)" fill="#fff" stroke="#080c24" stroke-width="1">
+          <rect width="45" height="32" rx="4" stroke="none"/>
+          <rect x="0.5" y="0.5" width="44" height="31" rx="3.5" fill="none"/>
+        </g>
+        <g id="Group_627" data-name="Group 627" transform="translate(16.339 0.545)">
+          <line id="Line_69" data-name="Line 69" y2="8.714" transform="translate(0)" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_70" data-name="Line 70" y2="8.714" transform="translate(13.071)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+        <g id="Group_628" data-name="Group 628" transform="translate(16.339 22.875)">
+          <line id="Line_69-2" data-name="Line 69" y2="9" transform="translate(0.147 -0.14)" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_70-2" data-name="Line 70" y2="9" transform="translate(13.147 -0.14)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+        <g id="Rectangle_268" data-name="Rectangle 268" transform="translate(10.486 7.734)" fill="#fff" stroke="#080c24" stroke-width="1">
+          <rect width="24" height="16" rx="4" stroke="none"/>
+          <rect x="0.5" y="0.5" width="23" height="15" rx="3.5" fill="none"/>
+        </g>
+        <g id="Group_629" data-name="Group 629" transform="translate(0.545 11.982)">
+          <line id="Line_71" data-name="Line 71" x2="10.893" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_72" data-name="Line 72" x2="10.893" transform="translate(0 7.625)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+        <g id="Group_630" data-name="Group 630" transform="translate(34.312 11.982)">
+          <line id="Line_71-2" data-name="Line 71" x2="10.893" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_72-2" data-name="Line 72" x2="10.893" transform="translate(0 7.625)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+    <g id="Group_618" data-name="Group 618" transform="translate(505.417 868.15)">
+      <g transform="matrix(1, 0, 0, 1, -175.42, -101.15)" filter="url(#Rectangle_265)">
+        <rect id="Rectangle_265-2" data-name="Rectangle 265" width="407.386" height="239.639" rx="20" transform="translate(175.42 101.15)" stroke="rgba(255,255,255,0.5)" stroke-width="1" fill="url(#linear-gradient-2)"/>
+      </g>
+      <g id="Group_615" data-name="Group 615" transform="translate(302.549 192.256)">
+        <g id="Group_46" data-name="Group 46" transform="translate(0 0)">
+          <path id="Path_67" data-name="Path 67" d="M32.943,24.242h-6.2L30.617.426h6.2ZM21.526.426,15.614,16.807l-.7-3.528h0L12.829,2.57A2.654,2.654,0,0,0,9.887.426H.115L0,.829A23.2,23.2,0,0,1,6.486,3.551l5.387,20.692h6.461L28.2.426ZM70.3,24.242h5.694L71.027.425H66.042A2.849,2.849,0,0,0,63.18,2.2L53.932,24.242H60.4L61.688,20.7h7.883Zm-6.823-8.425L66.732,6.9l1.833,8.913ZM54.417,6.153,55.3,1.038A17.9,17.9,0,0,0,49.725,0C46.648,0,39.34,1.345,39.34,7.885c0,6.153,8.576,6.229,8.576,9.461S40.224,20,37.685,17.961l-.922,5.348a17.377,17.377,0,0,0,7,1.345c4.231,0,10.615-2.191,10.615-8.154,0-6.192-8.653-6.769-8.653-9.461s6.04-2.347,8.693-.885Z" transform="translate(0 0)" fill="#fff"/>
+        </g>
+        <path id="Path_68" data-name="Path 68" d="M14.915,12.855,12.829,2.144A2.654,2.654,0,0,0,9.887,0H.115L0,.4A24.025,24.025,0,0,1,9.2,5.024,18.572,18.572,0,0,1,14.915,12.855Z" transform="translate(0 0.425)" fill="#fff"/>
+      </g>
+      <g id="Group_625" data-name="Group 625" transform="translate(154.757 69.168) rotate(1)" opacity="0.5">
+        <path id="Path_328-2" data-name="Path 328" d="M49.141,98.283A49.142,49.142,0,1,0,0,49.142,49.142,49.142,0,0,0,49.141,98.283" transform="translate(0 0)" fill="none" stroke="#fff" stroke-width="4"/>
+        <path id="Path_329-2" data-name="Path 329" d="M0,15.39,43.937.158a2.867,2.867,0,0,1,3.807,2.709V14.116L3.807,29.347A2.867,2.867,0,0,1,0,26.639Z" transform="translate(25.222 12.173)" fill="#02eab8"/>
+        <path id="Path_330-2" data-name="Path 330" d="M0,4.385,12.254.157a2.873,2.873,0,0,1,3.811,2.717v10.88L3.829,18.049A2.873,2.873,0,0,1,0,15.337Z" transform="translate(44.956 37.453)" fill="#f5194a"/>
+        <path id="Path_331-2" data-name="Path 331" d="M.078,3.772,10.543.157a2.862,2.862,0,0,1,3.8,2.706v38.7L1.809,36.609A2.861,2.861,0,0,1,0,33.945Z" transform="translate(25.226 45.034)" fill="#fff"/>
+      </g>
+      <g id="Group_633" data-name="Group 633" transform="translate(22.33 22.33)" opacity="0.6">
+        <g id="Rectangle_267-2" data-name="Rectangle 267" transform="translate(0.253 -0.48)" fill="#fff" stroke="#080c24" stroke-width="1">
+          <rect width="45" height="32" rx="4" stroke="none"/>
+          <rect x="0.5" y="0.5" width="44" height="31" rx="3.5" fill="none"/>
+        </g>
+        <g id="Group_627-2" data-name="Group 627" transform="translate(16.339 0.545)">
+          <line id="Line_69-3" data-name="Line 69" y2="8.714" transform="translate(0)" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_70-3" data-name="Line 70" y2="8.714" transform="translate(13.071)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+        <g id="Group_628-2" data-name="Group 628" transform="translate(16.339 22.875)">
+          <line id="Line_69-4" data-name="Line 69" y2="9" transform="translate(-0.086 -0.355)" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_70-4" data-name="Line 70" y2="9" transform="translate(12.914 -0.355)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+        <g id="Rectangle_268-2" data-name="Rectangle 268" transform="translate(11.253 7.52)" fill="#fff" stroke="#080c24" stroke-width="1">
+          <rect width="24" height="16" rx="4" stroke="none"/>
+          <rect x="0.5" y="0.5" width="23" height="15" rx="3.5" fill="none"/>
+        </g>
+        <g id="Group_629-2" data-name="Group 629" transform="translate(0.545 11.982)">
+          <line id="Line_71-3" data-name="Line 71" x2="10.893" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_72-3" data-name="Line 72" x2="10.893" transform="translate(0 7.625)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+        <g id="Group_630-2" data-name="Group 630" transform="translate(34.312 11.982)">
+          <line id="Line_71-4" data-name="Line 71" x2="10.893" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_72-4" data-name="Line 72" x2="10.893" transform="translate(0 7.625)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+    <g id="Group_617" data-name="Group 617" transform="translate(471.194 845.91)">
+      <g transform="matrix(1, 0, 0, 1, -141.19, -78.91)" filter="url(#Rectangle_264)">
+        <rect id="Rectangle_264-2" data-name="Rectangle 264" width="408" height="240" rx="20" transform="translate(141 79)" stroke="rgba(255,255,255,0.5)" stroke-width="1" fill="url(#linear-gradient-3)"/>
+      </g>
+      <g id="Group_616" data-name="Group 616" transform="translate(318.066 178.64)">
+        <circle id="Ellipse_47-2" data-name="Ellipse 47" cx="19.5" cy="19.5" r="19.5" transform="translate(-0.26 0.451)" fill="#eb001b" stroke="#fff" stroke-width="1"/>
+        <ellipse id="Ellipse_48-2" data-name="Ellipse 48" cx="20" cy="19.5" rx="20" ry="19.5" transform="translate(24.74 0.451)" fill="#f79e1b" stroke="#fff" stroke-width="1"/>
+      </g>
+      <g id="Group_624" data-name="Group 624" transform="translate(155.302 69.713) rotate(1)" opacity="0.5">
+        <path id="Path_328-3" data-name="Path 328" d="M49.141,98.283A49.142,49.142,0,1,0,0,49.142,49.142,49.142,0,0,0,49.141,98.283" transform="translate(0 0)" fill="none" stroke="#fff" stroke-width="4"/>
+        <path id="Path_329-3" data-name="Path 329" d="M0,15.39,43.937.158a2.867,2.867,0,0,1,3.807,2.709V14.116L3.807,29.347A2.867,2.867,0,0,1,0,26.639Z" transform="translate(25.222 12.173)" fill="#02eab8"/>
+        <path id="Path_330-3" data-name="Path 330" d="M0,4.385,12.254.157a2.873,2.873,0,0,1,3.811,2.717v10.88L3.829,18.049A2.873,2.873,0,0,1,0,15.337Z" transform="translate(44.956 37.453)" fill="#f5194a"/>
+        <path id="Path_331-3" data-name="Path 331" d="M.078,3.772,10.543.157a2.862,2.862,0,0,1,3.8,2.706v38.7L1.809,36.609A2.861,2.861,0,0,1,0,33.945Z" transform="translate(25.226 45.034)" fill="#fff"/>
+      </g>
+      <g id="Group_632" data-name="Group 632" transform="translate(21.785 21.785)" opacity="0.6">
+        <g id="Rectangle_267-3" data-name="Rectangle 267" transform="translate(0.02 0.305)" fill="#fff" stroke="#080c24" stroke-width="1">
+          <rect width="46" height="31" rx="4" stroke="none"/>
+          <rect x="0.5" y="0.5" width="45" height="30" rx="3.5" fill="none"/>
+        </g>
+        <g id="Group_627-3" data-name="Group 627" transform="translate(16.339 0.545)">
+          <line id="Line_69-5" data-name="Line 69" y2="8.714" transform="translate(0)" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_70-5" data-name="Line 70" y2="8.714" transform="translate(13.071)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+        <g id="Group_628-3" data-name="Group 628" transform="translate(16.339 22.875)">
+          <line id="Line_69-6" data-name="Line 69" y2="8" transform="translate(-0.319 0.43)" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_70-6" data-name="Line 70" y2="8" transform="translate(12.681 0.43)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+        <g id="Rectangle_268-3" data-name="Rectangle 268" transform="translate(11.02 7.305)" fill="#fff" stroke="#080c24" stroke-width="1">
+          <rect width="24" height="17" rx="4" stroke="none"/>
+          <rect x="0.5" y="0.5" width="23" height="16" rx="3.5" fill="none"/>
+        </g>
+        <g id="Group_629-3" data-name="Group 629" transform="translate(0.545 11.982)">
+          <line id="Line_71-5" data-name="Line 71" x2="10.893" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_72-5" data-name="Line 72" x2="10.893" transform="translate(0 7.625)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+        <g id="Group_630-3" data-name="Group 630" transform="translate(34.312 11.982)">
+          <line id="Line_71-6" data-name="Line 71" x2="10.893" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_72-6" data-name="Line 72" x2="10.893" transform="translate(0 7.625)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+    <g id="Group_623" data-name="Group 623" transform="translate(360 787)">
+      <g transform="matrix(1, 0, 0, 1, -30, -20)" filter="url(#Rectangle_263)">
+        <g id="Rectangle_263-2" data-name="Rectangle 263" transform="translate(30 20)" stroke="rgba(255,255,255,0.5)" stroke-width="1" fill="url(#linear-gradient-4)">
+          <rect width="407" height="240" rx="20" stroke="none"/>
+          <rect x="0.5" y="0.5" width="406" height="239" rx="19.5" fill="none"/>
+        </g>
+      </g>
+      <g id="Group_621" data-name="Group 621" transform="translate(297.926 192.8)">
+        <g id="Group_46-2" data-name="Group 46" transform="translate(0 0)">
+          <path id="Path_67-2" data-name="Path 67" d="M32.943,24.242h-6.2L30.617.426h6.2ZM21.526.426,15.614,16.807l-.7-3.528h0L12.829,2.57A2.654,2.654,0,0,0,9.887.426H.115L0,.829A23.2,23.2,0,0,1,6.486,3.551l5.387,20.692h6.461L28.2.426ZM70.3,24.242h5.694L71.027.425H66.042A2.849,2.849,0,0,0,63.18,2.2L53.932,24.242H60.4L61.688,20.7h7.883Zm-6.823-8.425L66.732,6.9l1.833,8.913ZM54.417,6.153,55.3,1.038A17.9,17.9,0,0,0,49.725,0C46.648,0,39.34,1.345,39.34,7.885c0,6.153,8.576,6.229,8.576,9.461S40.224,20,37.685,17.961l-.922,5.348a17.377,17.377,0,0,0,7,1.345c4.231,0,10.615-2.191,10.615-8.154,0-6.192-8.653-6.769-8.653-9.461s6.04-2.347,8.693-.885Z" transform="translate(0 0)" fill="#fff"/>
+        </g>
+        <path id="Path_68-2" data-name="Path 68" d="M14.915,12.855,12.829,2.144A2.654,2.654,0,0,0,9.887,0H.115L0,.4A24.025,24.025,0,0,1,9.2,5.024,18.572,18.572,0,0,1,14.915,12.855Z" transform="translate(0 0.425)" fill="#fff"/>
+      </g>
+      <g id="Group_622" data-name="Group 622" transform="translate(155.726 70.137) rotate(1)" opacity="0.5">
+        <path id="Path_328-4" data-name="Path 328" d="M49.141,98.283A49.142,49.142,0,1,0,0,49.142,49.142,49.142,0,0,0,49.141,98.283" transform="translate(0 0)" fill="none" stroke="#fff" stroke-width="4"/>
+        <path id="Path_329-4" data-name="Path 329" d="M0,15.39,43.937.158a2.867,2.867,0,0,1,3.807,2.709V14.116L3.807,29.347A2.867,2.867,0,0,1,0,26.639Z" transform="translate(25.222 12.173)" fill="#02eab8"/>
+        <path id="Path_330-4" data-name="Path 330" d="M0,4.385,12.254.157a2.873,2.873,0,0,1,3.811,2.717v10.88L3.829,18.049A2.873,2.873,0,0,1,0,15.337Z" transform="translate(44.956 37.453)" fill="#f5194a"/>
+        <path id="Path_331-4" data-name="Path 331" d="M.078,3.772,10.543.157a2.862,2.862,0,0,1,3.8,2.706v38.7L1.809,36.609A2.861,2.861,0,0,1,0,33.945Z" transform="translate(25.226 45.034)" fill="#fff"/>
+      </g>
+      <g id="Group_631" data-name="Group 631" transform="translate(21.785 21.785)" opacity="0.6">
+        <g id="Rectangle_267-4" data-name="Rectangle 267" transform="translate(0.215 0.215)" fill="#fff" stroke="#080c24" stroke-width="1">
+          <rect width="46" height="31" rx="4" stroke="none"/>
+          <rect x="0.5" y="0.5" width="45" height="30" rx="3.5" fill="none"/>
+        </g>
+        <g id="Group_627-4" data-name="Group 627" transform="translate(16.339 0.545)">
+          <line id="Line_69-7" data-name="Line 69" y2="8.714" transform="translate(0)" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_70-7" data-name="Line 70" y2="8.714" transform="translate(13.071)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+        <g id="Group_628-4" data-name="Group 628" transform="translate(16.339 22.875)">
+          <line id="Line_69-8" data-name="Line 69" y2="8" transform="translate(-0.124 0.34)" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_70-8" data-name="Line 70" y2="8" transform="translate(12.876 0.34)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+        <g id="Rectangle_268-4" data-name="Rectangle 268" transform="translate(11.215 7.215)" fill="#fff" stroke="#080c24" stroke-width="1">
+          <rect width="24" height="17" rx="4" stroke="none"/>
+          <rect x="0.5" y="0.5" width="23" height="16" rx="3.5" fill="none"/>
+        </g>
+        <g id="Group_629-4" data-name="Group 629" transform="translate(0.545 11.982)">
+          <line id="Line_71-7" data-name="Line 71" x2="10.893" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_72-7" data-name="Line 72" x2="10.893" transform="translate(0 7.625)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+        <g id="Group_630-4" data-name="Group 630" transform="translate(34.312 11.982)">
+          <line id="Line_71-8" data-name="Line 71" x2="10.893" fill="none" stroke="#080c24" stroke-width="1"/>
+          <line id="Line_72-8" data-name="Line 72" x2="10.893" transform="translate(0 7.625)" fill="none" stroke="#080c24" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
